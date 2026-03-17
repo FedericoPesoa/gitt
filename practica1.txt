@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 la verdad no se
+=======
+ola como estas
+>>>>>>> feature-x
 como va
