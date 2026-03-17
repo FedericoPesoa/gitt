@@ -1,6 +1,10 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 la verdad no se
 =======
 ola como estas
 >>>>>>> feature-x
+=======
+hola
+>>>>>>> parent of 17c0a40 (3ro nuevo de segunda rama)
 como va
